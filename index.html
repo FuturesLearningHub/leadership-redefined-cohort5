@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leadership Redefined Cohort 5 · Vanderbilt University</title>
+<meta name="description" content="Leadership Redefined, Cohort 5: the program plan and the Symposium day for 137 Vanderbilt staff leaders, M4 to E1.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-96.png" sizes="96x96" type="image/png">
+<style>
+@font-face{font-family:"Libre Caslon Display";src:url(assets/fonts/libre-caslon-display-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Libre Caslon Text";src:url(assets/fonts/libre-caslon-text-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Libre Caslon Text";src:url(assets/fonts/libre-caslon-text-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Inter";src:url(assets/fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Inter";src:url(assets/fonts/inter-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Inter";src:url(assets/fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Antonio";src:url(assets/fonts/antonio-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+
+:root{
+  --vu-black:#1C1C1C; --vu-white:#FFFFFF; --vu-gold:#CFAE70; --vu-oak:#946E24;
+  --vu-highlight:#ECB748; --vu-cream:#F5F3EF; --vu-sand:#E0D5C0;
+  --serif:"Libre Caslon Display",Georgia,serif; --serif-it:"Libre Caslon Text",Georgia,serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; --cond:"Antonio","Arial Narrow",sans-serif;
+}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:#1C1C1C;color:#FFFFFF;font-family:var(--sans);font-size:1.0625rem;line-height:1.6}
+*,*::before,*::after{box-sizing:border-box}
+img{max-width:100%;height:auto}
+
+/* theme scopes: components read only these */
+.th-dark{--bg:#1C1C1C;--tx:#FFFFFF;--tx2:#BDBDBD;--tx3:#A3A3A3;--eyebrow:#CFAE70;--acc:#CFAE70;--link:#CFAE70;--strong:#ECB748;--focus:#ECB748;--card:#262624;--line:rgba(255,255,255,.14);--btn-bg:#CFAE70;--btn-tx:#1C1C1C;background:var(--bg);color:var(--tx)}
+.th-light{--bg:#FFFFFF;--tx:#1C1C1C;--tx2:#555555;--tx3:#6E6E6E;--eyebrow:#946E24;--acc:#946E24;--link:#946E24;--strong:#946E24;--focus:#946E24;--card:#FFFFFF;--line:#E0D5C0;--btn-bg:#1C1C1C;--btn-tx:#FFFFFF;background:var(--bg);color:var(--tx)}
+
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:100;background:#1C1C1C;color:#FFFFFF;padding:10px 16px;border:2px solid #ECB748}
+.skip:focus{left:16px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* top nav */
+.nav{position:sticky;top:0;z-index:50;background:#141414;border-bottom:1px solid rgba(207,174,112,.3);--focus:#ECB748}
+.nav .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1200px;margin:0 auto;padding:12px 16px}
+.logo{display:flex;align-items:center;gap:14px;min-width:0;text-decoration:none}
+.logo img{height:40px;width:auto;display:block;flex:none}
+.lockup-div{width:1px;align-self:stretch;min-height:22px;background:var(--vu-oak);flex:none}
+.lockup-name{font-family:var(--cond);font-weight:700;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase;color:var(--vu-gold);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.links{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap;justify-content:flex-end}
+.links a{display:block;padding:8px 10px;color:#FFFFFF;text-decoration:none;font-family:var(--cond);font-weight:700;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:2px solid transparent}
+.links a:hover,.links a[aria-current="true"]{border-bottom-color:var(--vu-gold);color:var(--vu-gold)}
+@media (max-width:980px){.links{display:none}}
+@media (max-width:520px){.lockup-div,.lockup-name{display:none}}
+
+/* layout */
+section{padding:88px 0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--cond);font-weight:700;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--eyebrow);margin:0 0 14px}
+.eyebrow .tick{width:22px;height:2px;background:var(--acc)}
+h1,h2,h3{font-weight:400;margin:0}
+h1{font-family:var(--serif);font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.05;margin-bottom:20px}
+h2{font-family:var(--serif);font-size:clamp(2rem,4vw,3rem);line-height:1.1;margin-bottom:16px}
+h1 em,h2 em{font-family:var(--serif-it);font-style:italic}
+h3{font-family:var(--sans);font-weight:600;font-size:1.15rem;line-height:1.35;margin-bottom:6px}
+.lead{font-size:1.15rem;color:var(--tx2);max-width:760px;margin:0 0 36px}
+.sec-head{margin-bottom:36px}
+.note{color:var(--tx2);font-size:.95rem;margin-top:24px;max-width:780px}
+.bridge{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);color:var(--tx2)}
+.bridge em{font-family:var(--serif-it);color:var(--tx)}
+
+/* hero */
+.hero{padding:96px 0 88px;background:#1C1C1C;color:#FFFFFF}
+.hero .eyebrow{color:var(--vu-gold)}
+.hero .lead{color:#BDBDBD}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;list-style:none;margin:0;padding:0}
+.stats li{border-top:2px solid var(--vu-gold);padding-top:14px}
+.stats b{display:block;font-family:var(--serif);font-weight:400;font-size:2.6rem;line-height:1;color:#FFFFFF}
+.stats span{color:#BDBDBD;font-size:.95rem}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* cards */
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:860px){.g2,.g3{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:22px}
+.card p{margin:0;color:var(--tx2)}
+.label{font-family:var(--cond);font-weight:700;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--eyebrow);display:block;margin-bottom:8px}
+.change .was{color:var(--tx3);font-size:.95rem;margin-bottom:10px}
+.change .now{color:var(--tx)}
+
+/* arc */
+.arc{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0;counter-reset:ph}
+.arc li{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px;position:relative}
+.arc li.key{border:2px solid var(--acc)}
+.th-dark .arc li.key{background:rgba(207,174,112,.12)}
+.arc .when{font-family:var(--cond);font-weight:700;letter-spacing:.08em;font-size:.78rem;color:var(--eyebrow);text-transform:uppercase}
+.arc h3{margin:6px 0}
+.arc p{margin:0;color:var(--tx2);font-size:.95rem}
+.gates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;margin:20px 0 0;padding:0}
+.gates li{border-left:3px solid var(--acc);padding:6px 0 6px 14px;color:var(--tx2)}
+.gates b{color:var(--tx);display:block}
+@media (max-width:900px){.arc{grid-template-columns:1fr 1fr}.gates{grid-template-columns:1fr}}
+@media (max-width:520px){.arc{grid-template-columns:1fr}}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.chip{font:inherit;font-family:var(--cond);font-weight:700;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;padding:8px 14px;border-radius:999px;border:1px solid var(--acc);background:transparent;color:var(--tx);cursor:pointer;min-height:40px}
+.chip[aria-pressed="true"]{background:var(--btn-bg);color:var(--btn-tx);border-color:var(--btn-bg)}
+.count{color:var(--tx2);font-size:.95rem;margin:0 0 12px}
+
+/* run of show */
+.ros{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ros li{display:grid;grid-template-columns:150px 70px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
+.ros .t{font-family:var(--cond);font-weight:700;letter-spacing:.06em;font-size:1rem}
+.ros .m{color:var(--tx2);font-size:.95rem}
+.ros .what b{display:block;font-weight:600}
+.ros .what span{color:var(--tx2);font-size:.95rem}
+.kind{display:inline-block;font-family:var(--cond);font-weight:700;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--acc);color:var(--eyebrow);border-radius:999px;padding:2px 10px;margin-bottom:6px}
+.ros li.stage{border-left:4px solid var(--acc);padding-left:14px}
+.ros li[hidden]{display:none}
+@media (max-width:640px){.ros li{grid-template-columns:1fr;gap:4px}}
+
+/* breakouts */
+.rot{width:100%;border-collapse:collapse;margin-bottom:12px}
+.rot th,.rot td{border:1px solid var(--line);padding:14px;text-align:left;vertical-align:top}
+.rot thead th{font-family:var(--cond);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;color:var(--eyebrow)}
+.rot tbody th{font-weight:600;white-space:nowrap}
+.tablewrap{overflow-x:auto}
+.sess{margin-top:16px}
+.sess-btn{all:unset;box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;cursor:pointer;padding:20px 22px}
+.sess-btn:focus-visible{outline:3px solid var(--focus);outline-offset:-3px}
+.sess-btn .label{margin:0}
+.sess-btn h3{margin:4px 0 0}
+.sess-btn .plus{font-family:var(--cond);font-weight:700;font-size:1.4rem;color:var(--eyebrow);flex:none}
+.sess{padding:0}
+.sess-body{padding:0 22px 22px}
+.sess-body p{color:var(--tx2);margin:0 0 12px}
+.steps{margin:0;padding-left:22px}
+.steps li{margin-bottom:8px;color:var(--tx)}
+.steps li span{color:var(--tx2)}
+.tbd{display:inline-block;font-family:var(--cond);font-weight:700;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;padding:2px 10px;border-radius:999px;border:1px dashed var(--strong);color:var(--strong);margin-left:8px;vertical-align:middle}
+
+/* workstreams */
+.ws{list-style:none;margin:0;padding:0}
+.ws li{display:grid;grid-template-columns:110px 130px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.ws .w{font-family:var(--cond);font-weight:700;letter-spacing:.06em}
+.ws .s{color:var(--eyebrow);font-family:var(--cond);font-weight:700;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;padding-top:3px}
+.ws li[hidden]{display:none}
+@media (max-width:640px){.ws li{grid-template-columns:1fr;gap:2px}}
+
+/* decisions */
+.dec{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.dec li{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.dec .st{flex:none;font-family:var(--cond);font-weight:700;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--acc);color:var(--eyebrow);border-radius:999px;padding:2px 10px;margin-top:3px}
+.dec p{margin:0}
+.dec p span{display:block;color:var(--tx2);font-size:.95rem}
+
+/* footer */
+footer{background:#141414;color:#BDBDBD;padding:48px 0;border-top:1px solid rgba(207,174,112,.3);font-size:.95rem;--focus:#ECB748}
+footer .wrap{display:flex;gap:32px;align-items:flex-start;flex-wrap:wrap}
+footer img{width:110px;height:auto}
+footer p{margin:0 0 8px;max-width:680px}
+footer a{color:var(--vu-gold)}
+.fprogram{font-family:var(--cond);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--vu-gold)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="nav">
+  <div class="bar">
+    <a class="logo" href="#top" aria-label="Vanderbilt University, Leadership Redefined home">
+      <img src="assets/img/vu-lockup-white.png" alt="Vanderbilt University" width="166" height="43">
+      <span class="lockup-div" aria-hidden="true"></span>
+      <span class="lockup-name">Leadership Redefined</span>
+    </a>
+    <nav aria-label="Sections">
+      <ul class="links">
+        <li><a href="#changes">What changes</a></li>
+        <li><a href="#arc">The arc</a></li>
+        <li><a href="#day">The day</a></li>
+        <li><a href="#breakouts">Breakouts</a></li>
+        <li><a href="#cohort">Cohort</a></li>
+        <li><a href="#plan">Plan</a></li>
+        <li><a href="#decisions">Decisions</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero th-dark" id="top" aria-label="Overview">
+  <div class="wrap">
+    <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Vanderbilt University &middot; Leadership Redefined &middot; Cohort 5</p>
+    <h1>Leadership, <em>redefined</em>.</h1>
+    <p class="lead">137 staff leaders finish the web-based course first, spend one active day together at the Symposium, then keep going in coaching with Aboard until their pod&rsquo;s capstone is done.</p>
+    <ul class="stats" aria-label="Program at a glance">
+      <li><b>137</b><span>Leaders, grades M4 to E1</span></li>
+      <li><b>23</b><span>Pods of five or six</span></li>
+      <li><b>3</b><span>Breakout rounds, 45 minutes each</span></li>
+      <li><b>8</b><span>Weeks of Aboard coaching</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="th-light" id="changes" aria-labelledby="changes-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>What changes / 01</p>
+      <h2 id="changes-h">What the last cohort <em>told</em> us.</h2>
+      <p class="lead">Every change below answers a theme from the October 2026 Symposium survey.</p>
+    </div>
+    <div class="grid g2">
+      <article class="card change"><span class="label">Capstone and pods</span><p class="was">Never explained on the day.</p><p class="now">The course comes first, pods sit together from breakfast, and a 45-minute Capstone Launch ends with every pod booking its first coaching session.</p></article>
+      <article class="card change"><span class="label">Too much sitting</span><p class="was">A long run of talks in one room.</p><p class="now">Shorter main-stage slots and three 45-minute breakouts that move people between rooms.</p></article>
+      <article class="card change"><span class="label">Overlapping talks</span><p class="was">Brand content repeated the Chancellor&rsquo;s vision.</p><p class="now">Each speaker gets a lane: the Chancellor on vision, Steve on carrying the story to your team, John on what to try at your level.</p></article>
+      <article class="card change"><span class="label">Actionable for managers</span><p class="was">Hard to act on at a mid-manager level.</p><p class="now">A new session, Bring It Home, on engaging your staff, plus an applied lab proposed for John and Steve to lead.</p></article>
+      <article class="card change"><span class="label">Energy and pacing</span><p class="was">Comedy opener got mixed reviews.</p><p class="now">Third Coast stays as the opener at 30 minutes, and Arthur Brooks resets the room at midday.</p></article>
+      <article class="card change"><span class="label">Lunch and logistics</span><p class="was">Crowded seating, poor food, parking and audio trouble.</p><p class="now">A 45-minute elevated lunch at round tables in its own room, dietary needs taken at registration, assigned parking and an audio check in every room.</p></article>
+    </div>
+    <p class="bridge">Next, the whole program from booking to <em>showcase</em>.</p>
+  </div>
+</section>
+
+<section class="th-dark" id="arc" aria-labelledby="arc-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>The arc / 02</p>
+      <h2 id="arc-h">Course first, then the <em>day</em>.</h2>
+      <p class="lead">Weeks count from the Symposium, marked S. Participants spend about 15 weeks in the program: four on the course, one day together, eight weeks of coaching, then two more to the showcase.</p>
+    </div>
+    <ol class="arc">
+      <li><span class="when">S minus 16 to S minus 8</span><h3>Plan and book</h3><p>Speakers, venue, Aboard contract.</p></li>
+      <li><span class="when">S minus 12 to S minus 6</span><h3>Enroll</h3><p>137 leaders nominated, 23 pods formed.</p></li>
+      <li><span class="when">S minus 4 to S minus 1</span><h3>Pre-work</h3><p>The web-based course, with pods meeting online.</p></li>
+      <li class="key"><span class="when">S, one day</span><h3>Symposium</h3><p>Main-stage talks and three breakout rounds.</p></li>
+      <li><span class="when">S plus 1 to S plus 8</span><h3>Coaching</h3><p>With Aboard, every pod every two weeks.</p></li>
+    </ol>
+    <ul class="gates" aria-label="Gates">
+      <li><b>Pods formed</b>S minus 6</li>
+      <li><b>Course complete</b>S minus 1, before anyone attends</li>
+      <li><b>Capstone briefs due</b>S plus 8, showcase at S plus 10</li>
+    </ul>
+    <p class="bridge">Next, the day itself, block by <em>block</em>.</p>
+  </div>
+</section>
+
+<section class="th-light" id="day" aria-labelledby="day-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>The day / 03</p>
+      <h2 id="day-h">The Symposium, minute by <em>minute</em>.</h2>
+      <p class="lead">The program runs 8:00 a.m. to 4:45 p.m.: about four hours on the main stage, two hours fifteen in breakouts, a 45-minute lunch, and about an hour of transitions. Times hold until the date and venue are confirmed.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Show blocks">
+      <button class="chip" type="button" data-f="all" aria-pressed="true">All blocks</button>
+      <button class="chip" type="button" data-f="stage" aria-pressed="false">Main stage</button>
+      <button class="chip" type="button" data-f="breakout" aria-pressed="false">Breakouts</button>
+      <button class="chip" type="button" data-f="pause" aria-pressed="false">Meals and transitions</button>
+    </div>
+    <p class="count" id="rosCount" role="status">Showing all 20 blocks.</p>
+    <ol class="ros" id="ros">
+      <li data-k="pause"><span class="t">7:15 to 8:00</span><span class="m">45 min</span><div class="what"><span class="kind">Arrival</span><b>Check-in and breakfast</b><span>Pods sit at their assigned round tables. Badges show pod number and breakout room.</span></div></li>
+      <li data-k="stage" class="stage"><span class="t">8:00 to 8:30</span><span class="m">30 min</span><div class="what"><span class="kind">Main stage</span><b>Third Coast Comedy: Yes, And Leadership</b><span>A shorter opener. They land one improv rule the breakouts reuse.</span></div></li>
+      <li data-k="stage" class="stage"><span class="t">8:30 to 8:35</span><span class="m">5 min</span><div class="what"><span class="kind">Main stage</span><b>Welcome and the arc of the day</b><span>Program lead shows the whole program on one slide.</span></div></li>
+      <li data-k="stage" class="stage"><span class="t">8:35 to 9:35</span><span class="m">60 min</span><div class="what"><span class="kind">Main stage</span><b>Chancellor Daniel Diermeier</b><span>Vision, strategy and what comes next, with about 15 minutes of moderated questions. Builds on the course rather than repeating it.</span></div></li>
+      <li data-k="pause"><span class="t">9:35 to 9:45</span><span class="m">10 min</span><div class="what"><span class="kind">Transition</span><b>Stretch and coffee</b></div></li>
+      <li data-k="stage" class="stage"><span class="t">9:45 to 10:15</span><span class="m">30 min</span><div class="what"><span class="kind">Main stage</span><b>Steven K. Ertel: carrying the story to your team</b><span>Brand and reputation, focused on what a manager says and does.</span></div></li>
+      <li data-k="stage" class="stage"><span class="t">10:15 to 10:45</span><span class="m">30 min</span><div class="what"><span class="kind">Main stage</span><b>John M. Lutz: the entrepreneurial move at your level</b><span>Change and pilot thinking, with one example a manager can run.</span></div></li>
+      <li data-k="pause"><span class="t">10:45 to 11:00</span><span class="m">15 min</span><div class="what"><span class="kind">Transition</span><b>Break, then move to breakouts</b><span>Room signs and a host at each door.</span></div></li>
+      <li data-k="breakout"><span class="t">11:00 to 11:45</span><span class="m">45 min</span><div class="what"><span class="kind">Breakout</span><b>Round 1</b><span>Group 1 in Bring It Home. Group 2 in the Applied Leadership Lab.</span></div></li>
+      <li data-k="pause"><span class="t">11:45 to 12:00</span><span class="m">15 min</span><div class="what"><span class="kind">Transition</span><b>Walk to lunch</b></div></li>
+      <li data-k="pause"><span class="t">12:00 to 12:45</span><span class="m">45 min</span><div class="what"><span class="kind">Lunch</span><b>Elevated lunch</b><span>Its own dining room, round tables, plated or chef stations, real dietary options.</span></div></li>
+      <li data-k="pause"><span class="t">12:45 to 12:55</span><span class="m">10 min</span><div class="what"><span class="kind">Transition</span><b>Back to the main room</b></div></li>
+      <li data-k="stage" class="stage"><span class="t">12:55 to 1:55</span><span class="m">60 min</span><div class="what"><span class="kind">Main stage</span><b>Arthur Brooks: midday keynote</b><span>Length and topic to confirm with his team.</span></div></li>
+      <li data-k="pause"><span class="t">1:55 to 2:10</span><span class="m">15 min</span><div class="what"><span class="kind">Transition</span><b>Break, then move to breakouts</b></div></li>
+      <li data-k="breakout"><span class="t">2:10 to 2:55</span><span class="m">45 min</span><div class="what"><span class="kind">Breakout</span><b>Round 2</b><span>Groups switch: Group 1 to the Lab, Group 2 to Bring It Home.</span></div></li>
+      <li data-k="pause"><span class="t">2:55 to 3:05</span><span class="m">10 min</span><div class="what"><span class="kind">Transition</span><b>Pods stay together</b></div></li>
+      <li data-k="breakout"><span class="t">3:05 to 3:50</span><span class="m">45 min</span><div class="what"><span class="kind">Breakout</span><b>Round 3: Capstone Launch</b><span>Every pod, with Aboard coaches facilitating.</span></div></li>
+      <li data-k="pause"><span class="t">3:50 to 4:00</span><span class="m">10 min</span><div class="what"><span class="kind">Transition</span><b>Back to the main room</b></div></li>
+      <li data-k="stage" class="stage"><span class="t">4:00 to 4:45</span><span class="m">45 min</span><div class="what"><span class="kind">Main stage</span><b>Candice Storey Lee: high-performing teams</b><span>The last cohort&rsquo;s favorite closes the day. Her final five minutes bridge to coaching.</span></div></li>
+      <li data-k="pause"><span class="t">4:45</span><span class="m">&nbsp;</span><div class="what"><span class="kind">Close</span><b>Day ends</b><span>To end at 4:00 instead, shorten Brooks to 45 minutes, the Chancellor&rsquo;s questions to 5, and each transition to 5.</span></div></li>
+    </ol>
+    <p class="bridge">Next, what happens inside the <em>breakouts</em>.</p>
+  </div>
+</section>
+
+<section class="th-dark" id="breakouts" aria-labelledby="bo-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Breakouts / 04</p>
+      <h2 id="bo-h">Three rounds, every pod <em>moves</em>.</h2>
+      <p class="lead">Two groups of about 68 fill four rooms of about 34. The groups swap between the two content sessions, then every pod goes to Capstone Launch.</p>
+    </div>
+    <div class="tablewrap" tabindex="0" role="region" aria-label="Breakout rotation">
+      <table class="rot">
+        <caption class="sr-only">Breakout rotation by round and group</caption>
+        <thead><tr><th scope="col">Round</th><th scope="col">Rooms A and B: Group 1, pods 1 to 12</th><th scope="col">Rooms C and D: Group 2, pods 13 to 23</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1 &middot; 11:00</th><td>Bring It Home</td><td>Applied Leadership Lab</td></tr>
+          <tr><th scope="row">2 &middot; 2:10</th><td>Applied Leadership Lab</td><td>Bring It Home</td></tr>
+          <tr><th scope="row">3 &middot; 3:05</th><td>Capstone Launch, pods 1 to 6 in A, 7 to 12 in B</td><td>Capstone Launch, pods 13 to 18 in C, 19 to 23 in D</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Facilitators stay in one room and the people move. Each content session runs four times across the day.</p>
+
+    <div class="card sess">
+      <button class="sess-btn" type="button" aria-expanded="true" aria-controls="s1"><span><span class="label">Rounds 1 and 2 &middot; 45 min</span><h3>Bring It Home: from insight to action with your team</h3></span><span class="plus" aria-hidden="true">&minus;</span></button>
+      <div class="sess-body" id="s1">
+        <p>The engage-your-staff session. Every leader leaves with a 30-day plan that turns one Symposium idea into something their team does.</p>
+        <ol class="steps">
+          <li><b>Pick one</b> <span>(5 min). The single idea from the course or the morning that matters most to your team.</span></li>
+          <li><b>The 60-second version</b> <span>(10 min). Rewrite it in your team&rsquo;s language: what it is, why it matters here, what it asks of us.</span></li>
+          <li><b>Huddle rehearsal</b> <span>(15 min). In trios, one person runs a three-minute team huddle while the others react as staff would, skeptic included. Rotate. It reuses Third Coast&rsquo;s &ldquo;yes, and.&rdquo;</span></li>
+          <li><b>The Monday plan</b> <span>(10 min). One card: a conversation to have, an experiment the team runs, a signal it is working, a date to check back.</span></li>
+          <li><b>Commit out loud</b> <span>(5 min). Tell one person when you will hold the huddle. The card goes into your coaching file.</span></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="card sess">
+      <button class="sess-btn" type="button" aria-expanded="false" aria-controls="s2"><span><span class="label">Rounds 1 and 2 &middot; 45 min</span><h3>Applied Leadership Lab <span class="tbd">Leads to be confirmed</span></h3></span><span class="plus" aria-hidden="true">+</span></button>
+      <div class="sess-body" id="s2" hidden>
+        <p>John and Steve speak on the main stage. This lab, proposed for them to lead, takes their talks down to a manager&rsquo;s desk.</p>
+        <ol class="steps">
+          <li><b>Questions</b> <span>(10 min) on the talk.</span></li>
+          <li><b>Clinic</b> <span>(25 min). Tables bring a real problem, such as a stalled process or a message that is not landing. The lead coaches two or three live, and the room applies the pattern to their own.</span></li>
+          <li><b>Pilot sketch</b> <span>(10 min). What you would test in 30 days, at no cost and without asking permission.</span></li>
+        </ol>
+        <p style="margin-top:12px">If John and Steve cannot lead it, a facilitator runs the same format with a three-minute recorded prompt from each.</p>
+      </div>
+    </div>
+
+    <div class="card sess">
+      <button class="sess-btn" type="button" aria-expanded="false" aria-controls="s3"><span><span class="label">Round 3 &middot; 45 min &middot; every pod</span><h3>Capstone Launch: what the project is, and starting the work</h3></span><span class="plus" aria-hidden="true">+</span></button>
+      <div class="sess-body" id="s3" hidden>
+        <p>Aboard coaches facilitate, so the session hands each pod straight into coaching.</p>
+        <ol class="steps">
+          <li><b>What it is</b> <span>(10 min). The seven-section capstone brief, a strong past example, the timeline and the showcase.</span></li>
+          <li><b>Choose the problem</b> <span>(15 min). Narrow to one problem worth solving that connects to a university priority, using a one-page screen.</span></li>
+          <li><b>Roles and first draft</b> <span>(10 min). Name a lead, a writer and a stakeholder liaison. Draft section 1 together.</span></li>
+          <li><b>Meet your coach</b> <span>(10 min). The coaching rhythm, and session 1 booked before anyone leaves.</span></li>
+        </ol>
+      </div>
+    </div>
+    <p class="bridge">Next, who is in the <em>room</em>.</p>
+  </div>
+</section>
+
+<section class="th-light" id="cohort" aria-labelledby="co-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Cohort / 05</p>
+      <h2 id="co-h">137 leaders, 23 <em>pods</em>.</h2>
+      <p class="lead">Staff leaders from grade M4 through E1, in 22 pods of six and one of five.</p>
+    </div>
+    <div class="grid g3">
+      <article class="card"><span class="label">Nomination</span><p>Unit leaders nominate. The program team confirms grade and balances seats across schools and central units.</p></article>
+      <article class="card"><span class="label">Commitment</span><p>Enrollment means the whole program: the course, the full day, coaching and the capstone. Supervisors co-sign.</p></article>
+      <article class="card"><span class="label">Pod design</span><p>Mixed units and grades, one E-grade per pod where possible, no two people from one reporting line.</p></article>
+      <article class="card"><span class="label">Pods meet early</span><p>Pods are announced with the course launch so members meet online before the day.</p></article>
+      <article class="card"><span class="label">Registration</span><p>Captures dietary needs, accessibility needs and parking.</p></article>
+      <article class="card"><span class="label">Waitlist</span><p>Ten to fifteen names to backfill drops before the course launches.</p></article>
+    </div>
+    <p class="bridge">Next, the plan week by <em>week</em>.</p>
+  </div>
+</section>
+
+<section class="th-dark" id="plan" aria-labelledby="plan-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Plan / 06</p>
+      <h2 id="plan-h">Five workstreams, one <em>date</em>.</h2>
+      <p class="lead">Weeks count back from the Symposium. Booking Arthur Brooks and reworking the course as pre-work sit on the critical path.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Show workstream">
+      <button class="chip" type="button" data-w="all" aria-pressed="true">All</button>
+      <button class="chip" type="button" data-w="Speakers" aria-pressed="false">Speakers</button>
+      <button class="chip" type="button" data-w="Logistics" aria-pressed="false">Logistics</button>
+      <button class="chip" type="button" data-w="Enrollment" aria-pressed="false">Enrollment</button>
+      <button class="chip" type="button" data-w="Course" aria-pressed="false">Course</button>
+      <button class="chip" type="button" data-w="Breakouts" aria-pressed="false">Breakouts</button>
+      <button class="chip" type="button" data-w="Coaching" aria-pressed="false">Coaching and capstone</button>
+    </div>
+    <p class="count" id="wsCount" role="status">Showing all 19 tasks.</p>
+    <ul class="ws" id="ws">
+      <li data-w="Speakers"><span class="w">S minus 16</span><span class="s">Speakers</span><span>Book Arthur Brooks: date, length, fee, travel. Confirm Third Coast at 30 minutes. Hold the Chancellor, John, Steve and Candice.</span></li>
+      <li data-w="Logistics"><span class="w">S minus 16</span><span class="s">Logistics</span><span>Set the date. Book the main room, four breakout rooms of about 34, and a dining room with round tables for 137.</span></li>
+      <li data-w="Coaching"><span class="w">S minus 14</span><span class="s">Coaching</span><span>Contract Aboard: four to five coaches, cadence, platform and reporting.</span></li>
+      <li data-w="Course"><span class="w">S minus 14</span><span class="s">Course</span><span>Rework Course One and Two as pre-work. Their copy and narration still say the weeks after the Symposium.</span></li>
+      <li data-w="Enrollment"><span class="w">S minus 12</span><span class="s">Enrollment</span><span>Open nominations, M4 to E1, with whole-program commitment and supervisor sign-off.</span></li>
+      <li data-w="Speakers"><span class="w">S minus 10</span><span class="s">Speakers</span><span>Send each speaker a one-page brief: what the course covered, their lane, the audience and last cohort&rsquo;s feedback.</span></li>
+      <li data-w="Enrollment"><span class="w">S minus 8</span><span class="s">Enrollment</span><span>Close nominations. Confirm 137 and the waitlist.</span></li>
+      <li data-w="Breakouts"><span class="w">S minus 8</span><span class="s">Breakouts</span><span>Write facilitator guides for all three sessions. Decide whether John and Steve lead the Lab.</span></li>
+      <li data-w="Enrollment"><span class="w">S minus 6</span><span class="s">Enrollment</span><span>Form the 23 pods. Assign breakout groups and rooms.</span></li>
+      <li data-w="Logistics"><span class="w">S minus 5</span><span class="s">Logistics</span><span>Menu with dietary options, parking plan, audio and visual plan, signage.</span></li>
+      <li data-w="Course"><span class="w">S minus 4</span><span class="s">Course</span><span>Launch the course. Announce pods. Weekly completion nudges.</span></li>
+      <li data-w="Breakouts"><span class="w">S minus 2</span><span class="s">Breakouts</span><span>Dry run each session with its facilitators. Print Monday plan cards and problem screens.</span></li>
+      <li data-w="Course"><span class="w">S minus 1</span><span class="s">Course</span><span>Pre-work due. Follow up with anyone not finished.</span></li>
+      <li data-w="Logistics"><span class="w">S minus 1</span><span class="s">Logistics</span><span>Walk the run of show. Audio check in every room.</span></li>
+      <li data-w="Logistics"><span class="w">S</span><span class="s">All</span><span>Symposium day.</span></li>
+      <li data-w="Coaching"><span class="w">S plus 1</span><span class="s">Coaching</span><span>Aboard pod session 1, booked during Capstone Launch. Pulse survey goes out.</span></li>
+      <li data-w="Coaching"><span class="w">S plus 1 to 8</span><span class="s">Coaching</span><span>Coaching every two weeks per pod, with capstone milestones at S plus 3, 5 and 7.</span></li>
+      <li data-w="Coaching"><span class="w">S plus 8</span><span class="s">Capstone</span><span>Briefs due.</span></li>
+      <li data-w="Coaching"><span class="w">S plus 10</span><span class="s">Capstone</span><span>Showcase with leadership in the room. Celebrate the projects that move forward.</span></li>
+    </ul>
+    <p class="bridge">Last, what still needs a <em>decision</em>.</p>
+  </div>
+</section>
+
+<section class="th-light" id="decisions" aria-labelledby="dec-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Decisions / 07</p>
+      <h2 id="dec-h">What we still need to <em>confirm</em>.</h2>
+      <p class="lead">These are working assumptions. The plan holds its shape if any of them change.</p>
+    </div>
+    <ul class="dec">
+      <li><span class="st">Open</span><p>Symposium date and venue<span>Every week in the plan counts from it.</span></p></li>
+      <li><span class="st">Open</span><p>Day length<span>7:15 check-in to a 4:45 close, or trimmed to end at 4:00.</span></p></li>
+      <li><span class="st">Open</span><p>Arthur Brooks<span>Assumed 60 minutes, in person, right after lunch.</span></p></li>
+      <li><span class="st">Open</span><p>Applied Leadership Lab leads<span>John and Steve, or a facilitator with their recorded prompts.</span></p></li>
+      <li><span class="st">Open</span><p>Pre-work window<span>Four weeks, with the course finished before attending.</span></p></li>
+      <li><span class="st">Open</span><p>Aboard coaching<span>Pod sessions every two weeks for eight weeks. Are one-on-one sessions included?</span></p></li>
+      <li><span class="st">Open</span><p>Capstone showcase<span>Format, and who from leadership attends.</span></p></li>
+      <li><span class="st">Open</span><p>Budget<span>Brooks fee, Aboard contract, the catering upgrade and rooms.</span></p></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/img/vu-centered-white.png" alt="Vanderbilt University" width="110" height="110">
+    <div>
+      <p class="fprogram">Leadership Redefined &middot; Cohort 5</p>
+      <p>&copy; 2026 Vanderbilt University. Program plan, working draft.</p>
+      <p>Accessibility: this page is built to meet WCAG 2.2 Level AA. It works with a keyboard, a screen reader, 200% zoom and reduced motion. If anything here is hard to use, tell the Leadership Redefined program team and we will fix it.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  function filter(groupSel, btnAttr, itemSel, itemAttr, countEl, noun){
+    var btns = document.querySelectorAll(groupSel + ' [' + btnAttr + ']');
+    var items = document.querySelectorAll(itemSel);
+    btns.forEach(function(b){
+      b.addEventListener('click', function(){
+        var f = b.getAttribute(btnAttr), n = 0;
+        btns.forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        items.forEach(function(li){
+          var show = f === 'all' || li.getAttribute(itemAttr) === f;
+          li.hidden = !show; if (show) n++;
+        });
+        countEl.textContent = f === 'all' ? 'Showing all ' + n + ' ' + noun + '.' : 'Showing ' + n + ' of ' + items.length + ' ' + noun + ': ' + b.textContent + '.';
+      });
+    });
+  }
+  filter('#day .filters', 'data-f', '#ros li', 'data-k', document.getElementById('rosCount'), 'blocks');
+  filter('#plan .filters', 'data-w', '#ws li', 'data-w', document.getElementById('wsCount'), 'tasks');
+
+  document.querySelectorAll('.sess-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var open = b.getAttribute('aria-expanded') === 'true';
+      b.setAttribute('aria-expanded', open ? 'false' : 'true');
+      document.getElementById(b.getAttribute('aria-controls')).hidden = open;
+      b.querySelector('.plus').textContent = open ? '+' : '−';
+    });
+  });
+
+  var links = document.querySelectorAll('.links a');
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if (!e.isIntersecting) return;
+        links.forEach(function(a){ a.setAttribute('aria-current', a.getAttribute('href') === '#' + e.target.id ? 'true' : 'false'); });
+      });
+    }, {rootMargin:'-40% 0px -55% 0px'});
+    document.querySelectorAll('main section[id]').forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
