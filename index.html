@@ -110,15 +110,15 @@ h3{font-family:var(--sans);font-weight:600;font-size:1.15rem;line-height:1.35;ma
 
 /* run of show */
 .ros{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.ros li{display:grid;grid-template-columns:150px 70px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
+.ros>li{display:grid;grid-template-columns:150px 70px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
 .ros .t{font-family:var(--cond);font-weight:700;letter-spacing:.06em;font-size:1rem}
 .ros .m{color:var(--tx2);font-size:.95rem}
 .ros .what b{display:block;font-weight:600}
 .ros .what span{color:var(--tx2);font-size:.95rem}
 .kind{display:inline-block;font-family:var(--cond);font-weight:700;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--acc);color:var(--eyebrow);border-radius:999px;padding:2px 10px;margin-bottom:6px}
-.ros li.stage{border-left:4px solid var(--acc);padding-left:14px}
+.ros>li.stage{border-left:4px solid var(--acc);padding-left:14px}
 .ros li[hidden]{display:none}
-@media (max-width:640px){.ros li{grid-template-columns:1fr;gap:4px}}
+@media (max-width:640px){.ros>li{grid-template-columns:1fr;gap:4px}}
 
 /* breakouts */
 .rot{width:100%;border-collapse:collapse;margin-bottom:12px}
@@ -199,6 +199,12 @@ h3{font-family:var(--sans);font-weight:600;font-size:1.15rem;line-height:1.35;ma
 .rw p{margin:4px 0 0;color:var(--tx2)}
 .sheet .note{margin-top:16px}
 @media (max-width:760px){.facts{grid-template-columns:1fr}.sheet{padding:20px}.sh-num{width:44px;height:44px;font-size:1.4rem}.run li{grid-template-columns:1fr;gap:2px}.fmt{display:table;margin:4px 0 0}}
+.bmini{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:10px}
+.bmini li{border-left:3px solid var(--acc);padding:2px 0 2px 14px}
+.bw{display:block;font-family:var(--cond);font-weight:700;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--eyebrow)}
+.bmini a{font-weight:600;font-size:1.05rem;color:var(--tx)}
+.bd{display:block;color:var(--tx2);font-size:.95rem}
+.bo{display:block;color:var(--tx);font-size:.95rem;font-weight:500;margin-top:2px}
 /* footer */
 footer{background:#141414;color:#BDBDBD;padding:48px 0;border-top:1px solid rgba(207,174,112,.3);font-size:.95rem;--focus:#ECB748}
 footer .wrap{display:flex;gap:32px;align-items:flex-start;flex-wrap:wrap}
@@ -356,15 +362,15 @@ footer a{color:var(--vu-gold)}
       <li data-k="stage" class="stage"><span class="t">10:10 to 10:40</span><span class="m">30 min</span><div class="what"><span class="kind">Main stage</span><b>Steven K. Ertel: Communication, Storytelling &amp; Brand</b><span>30 minutes. Brief him on what the course already covered so the talk goes further.</span></div></li>
       <li data-k="stage" class="stage"><span class="t">10:40 to 11:10</span><span class="m">30 min</span><div class="what"><span class="kind">Main stage</span><b>John M. Lutz: Entrepreneurial Mindset</b><span>30 minutes. Brief him on what the course already covered so the talk goes further.</span></div></li>
       <li data-k="pause"><span class="t">11:10 to 11:25</span><span class="m">15 min</span><div class="what"><span class="kind">Transition</span><b>Break, then move to breakouts</b><span>Room signs and a host at each door.</span></div></li>
-      <li data-k="breakout"><span class="t">11:25 to 12:10</span><span class="m">45 min</span><div class="what"><span class="kind">Breakout</span><b>Round 1</b><span>Group 1 in Bring It Home. Group 2 in the Applied Leadership Lab.</span></div></li>
+      <li data-k="breakout"><span class="t">11:25 to 12:10</span><span class="m">45 min</span><div class="what"><span class="kind">Breakout</span><b>Breakout round 1: two sessions run side by side</b><ul class="bmini"><li><span class="bw">Group 1 &middot; pods 1 to 12 &middot; rooms A and B</span><a href="#bo-home">Bring It Home</a><span class="bd">Turn one idea from this morning into something your team does in the next 30 days. Rehearse a three-minute team huddle in trios.</span><span class="bo">You leave with: A Monday plan card for your team.</span></li><li><span class="bw">Group 2 &middot; pods 13 to 23 &middot; rooms C and D</span><a href="#bo-lab">Applied Leadership Lab</a><span class="bd">Apply Entrepreneurial Mindset and Communication, Storytelling &amp; Brand to a real problem from your own area, with live coaching from the lead.</span><span class="bo">You leave with: A one-page 30-day pilot sketch.</span></li></ul></div></li>
       <li data-k="pause"><span class="t">12:10 to 12:20</span><span class="m">10 min</span><div class="what"><span class="kind">Transition</span><b>Walk to lunch</b></div></li>
       <li data-k="pause"><span class="t">12:20 to 1:05</span><span class="m">45 min</span><div class="what"><span class="kind">Lunch</span><b>Elevated lunch</b><span>Its own dining room, round tables, plated or chef stations, real dietary options.</span></div></li>
       <li data-k="pause"><span class="t">1:05 to 1:10</span><span class="m">5 min</span><div class="what"><span class="kind">Transition</span><b>Back to the main room</b></div></li>
       <li data-k="stage" class="stage"><span class="t">1:10 to 2:10</span><span class="m">60 min</span><div class="what"><span class="kind">Main stage</span><b>Arthur Brooks</b><span>Session title, length and topic to confirm with his team.</span></div></li>
       <li data-k="pause"><span class="t">2:10 to 2:20</span><span class="m">10 min</span><div class="what"><span class="kind">Transition</span><b>Break, then move to breakouts</b></div></li>
-      <li data-k="breakout"><span class="t">2:20 to 3:05</span><span class="m">45 min</span><div class="what"><span class="kind">Breakout</span><b>Round 2</b><span>Groups switch: Group 1 to the Lab, Group 2 to Bring It Home.</span></div></li>
+      <li data-k="breakout"><span class="t">2:20 to 3:05</span><span class="m">45 min</span><div class="what"><span class="kind">Breakout</span><b>Breakout round 2: the groups swap</b><ul class="bmini"><li><span class="bw">Group 1 &middot; pods 1 to 12 &middot; rooms A and B</span><a href="#bo-lab">Applied Leadership Lab</a><span class="bd">Apply Entrepreneurial Mindset and Communication, Storytelling &amp; Brand to a real problem from your own area, with live coaching from the lead.</span><span class="bo">You leave with: A one-page 30-day pilot sketch.</span></li><li><span class="bw">Group 2 &middot; pods 13 to 23 &middot; rooms C and D</span><a href="#bo-home">Bring It Home</a><span class="bd">Turn one idea from this morning into something your team does in the next 30 days. Rehearse a three-minute team huddle in trios.</span><span class="bo">You leave with: A Monday plan card for your team.</span></li></ul></div></li>
       <li data-k="pause"><span class="t">3:05 to 3:10</span><span class="m">5 min</span><div class="what"><span class="kind">Transition</span><b>Pods stay together</b></div></li>
-      <li data-k="breakout"><span class="t">3:10 to 3:55</span><span class="m">45 min</span><div class="what"><span class="kind">Breakout</span><b>Round 3: Capstone Launch</b><span>Every pod, with Aboard coaches facilitating.</span></div></li>
+      <li data-k="breakout"><span class="t">3:10 to 3:55</span><span class="m">45 min</span><div class="what"><span class="kind">Breakout</span><b>Breakout round 3: Capstone Launch for every pod</b><ul class="bmini"><li><span class="bw">All pods &middot; about six pods per room &middot; rooms A to D, Aboard coaches lead</span><a href="#bo-cap">Capstone Launch</a><span class="bd">Learn what the capstone is, choose your pod&rsquo;s problem, set roles, start section 1 and meet your Aboard coach.</span><span class="bo">You leave with: A chosen problem, roles, and a first coach meeting.</span></li></ul></div></li>
       <li data-k="pause"><span class="t">3:55 to 4:05</span><span class="m">10 min</span><div class="what"><span class="kind">Transition</span><b>Back to the main room</b></div></li>
       <li data-k="stage" class="stage"><span class="t">4:05 to 4:50</span><span class="m">45 min</span><div class="what"><span class="kind">Main stage</span><b>Candice Storey Lee: High-Performing Teams</b><span>The last cohort&rsquo;s favorite closes the day. Her final five minutes bridge to coaching.</span></div></li>
       <li data-k="pause"><span class="t">4:50</span><span class="m">&nbsp;</span><div class="what"><span class="kind">Close</span><b>Day ends</b><span>To end at 4:30 instead, shorten Brooks to 45 minutes and the Chancellor&rsquo;s questions to 10.</span></div></li>
@@ -545,7 +551,7 @@ footer a{color:var(--vu-gold)}
       });
     });
   }
-  filter('#day .filters', 'data-f', '#ros li', 'data-k', document.getElementById('rosCount'), 'blocks');
+  filter('#day .filters', 'data-f', '#ros > li', 'data-k', document.getElementById('rosCount'), 'blocks');
   filter('#plan .filters', 'data-w', '#ws li', 'data-w', document.getElementById('wsCount'), 'tasks');
 
   document.querySelectorAll('.sess-btn').forEach(function(b){
