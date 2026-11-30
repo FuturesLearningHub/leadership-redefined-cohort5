@@ -176,6 +176,29 @@ h3{font-family:var(--sans);font-weight:600;font-size:1.15rem;line-height:1.35;ma
 .ev-btn .plus{font-family:var(--sans);font-weight:400;font-size:2rem;line-height:1;color:var(--eyebrow);flex:none}
 .evbox .ev{margin-top:0}
 .evh{margin:0;font:inherit}
+.th-dark{--fill:#262624}
+.th-light{--fill:#F5F3EF}
+.sheet{border:1px solid var(--line);border-radius:8px;margin-top:28px;padding:28px;background:var(--card)}
+.sh-head{display:flex;gap:20px;align-items:flex-start}
+.sh-num{flex:none;width:56px;height:56px;border-radius:50%;border:2px solid var(--acc);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.8rem;color:var(--tx)}
+.sh-head h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.5rem,3vw,2rem);line-height:1.15;margin:2px 0 8px}
+.sh-point{margin:0;font-size:1.1rem;color:var(--tx)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:24px 0 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fact p{margin:0;color:var(--tx2)}
+.out{margin:20px 0 0;background:var(--fill);border-left:4px solid var(--acc);border-radius:0 8px 8px 0;padding:16px 20px}
+.out .label{color:var(--tx)}
+.out p{margin:0;color:var(--tx);font-weight:500}
+.run-h{font-family:var(--cond);font-weight:700;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;color:var(--eyebrow);margin:28px 0 8px}
+.run{list-style:none;margin:0;padding:0}
+.run li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.run li:last-child{border-bottom:0}
+.rt{font-family:var(--cond);font-weight:700;font-size:1.05rem;letter-spacing:.04em;color:var(--tx);white-space:nowrap}
+.rt::after{content:" min";font-family:var(--sans);font-weight:400;font-size:.8rem;color:var(--tx2)}
+.rw b{font-weight:600;font-size:1.05rem}
+.fmt{display:inline-block;margin-left:10px;font-family:var(--cond);font-weight:700;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--acc);color:var(--eyebrow);border-radius:999px;padding:1px 9px;vertical-align:2px}
+.rw p{margin:4px 0 0;color:var(--tx2)}
+.sheet .note{margin-top:16px}
+@media (max-width:760px){.facts{grid-template-columns:1fr}.sheet{padding:20px}.sh-num{width:44px;height:44px;font-size:1.4rem}.run li{grid-template-columns:1fr;gap:2px}.fmt{display:table;margin:4px 0 0}}
 /* footer */
 footer{background:#141414;color:#BDBDBD;padding:48px 0;border-top:1px solid rgba(207,174,112,.3);font-size:.95rem;--focus:#ECB748}
 footer .wrap{display:flex;gap:32px;align-items:flex-start;flex-wrap:wrap}
@@ -362,53 +385,51 @@ footer a{color:var(--vu-gold)}
         <caption class="sr-only">Breakout rotation by round and group</caption>
         <thead><tr><th scope="col">Round</th><th scope="col">Rooms A and B: Group 1, pods 1 to 12</th><th scope="col">Rooms C and D: Group 2, pods 13 to 23</th></tr></thead>
         <tbody>
-          <tr><th scope="row">1 &middot; 11:00</th><td>Bring It Home</td><td>Applied Leadership Lab</td></tr>
-          <tr><th scope="row">2 &middot; 2:10</th><td>Applied Leadership Lab</td><td>Bring It Home</td></tr>
-          <tr><th scope="row">3 &middot; 3:05</th><td>Capstone Launch, pods 1 to 6 in A, 7 to 12 in B</td><td>Capstone Launch, pods 13 to 18 in C, 19 to 23 in D</td></tr>
+          <tr><th scope="row">1 &middot; 11:00</th><td><a href="#bo-home">Bring It Home</a></td><td><a href="#bo-lab">Applied Leadership Lab</a></td></tr>
+          <tr><th scope="row">2 &middot; 2:10</th><td><a href="#bo-lab">Applied Leadership Lab</a></td><td><a href="#bo-home">Bring It Home</a></td></tr>
+          <tr><th scope="row">3 &middot; 3:05</th><td><a href="#bo-cap">Capstone Launch</a>, pods 1 to 6 in A, 7 to 12 in B</td><td><a href="#bo-cap">Capstone Launch</a>, pods 13 to 18 in C, 19 to 23 in D</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note">Facilitators stay in one room and the people move. Each content session runs four times across the day.</p>
+    <p class="note">Facilitators stay in one room and the people move. Each content session runs four times across the day. Every pod does all three breakouts.</p>
 
-    <div class="card sess">
-      <button class="sess-btn" type="button" aria-expanded="true" aria-controls="s1"><span><span class="label">Rounds 1 and 2 &middot; 45 min</span><h3>Bring It Home: from insight to action with your team</h3></span><span class="plus" aria-hidden="true">&minus;</span></button>
-      <div class="sess-body" id="s1">
-        <p>The engage-your-staff session. Every leader leaves with a 30-day plan that turns one Symposium idea into something their team does.</p>
-        <ol class="steps">
-          <li><b>Pick one</b> <span>(5 min). The single idea from the course or the morning that matters most to your team.</span></li>
-          <li><b>The 60-second version</b> <span>(10 min). Rewrite it in your team&rsquo;s language: what it is, why it matters here, what it asks of us.</span></li>
-          <li><b>Huddle rehearsal</b> <span>(15 min). In trios, one person runs a three-minute team huddle while the others react as staff would, skeptic included. Rotate. It reuses Third Coast&rsquo;s &ldquo;yes, and.&rdquo;</span></li>
-          <li><b>The Monday plan</b> <span>(10 min). One card: a conversation to have, an experiment the team runs, a signal it is working, a date to check back.</span></li>
-          <li><b>Commit out loud</b> <span>(5 min). Tell one person when you will hold the huddle. The card goes into your coaching file.</span></li>
-        </ol>
-      </div>
-    </div>
-
-    <div class="card sess">
-      <button class="sess-btn" type="button" aria-expanded="false" aria-controls="s2"><span><span class="label">Rounds 1 and 2 &middot; 45 min</span><h3>Applied Leadership Lab <span class="tbd">Leads to be confirmed</span></h3></span><span class="plus" aria-hidden="true">+</span></button>
-      <div class="sess-body" id="s2" hidden>
-        <p>John and Steve speak on the main stage. This lab, proposed for them to lead, takes their talks down to a manager&rsquo;s desk.</p>
-        <ol class="steps">
-          <li><b>Questions</b> <span>(10 min) on the talk.</span></li>
-          <li><b>Clinic</b> <span>(25 min). Tables bring a real problem, such as a stalled process or a message that is not landing. The lead coaches two or three live, and the room applies the pattern to their own.</span></li>
-          <li><b>Pilot sketch</b> <span>(10 min). What you would test in 30 days, at no cost and without asking permission.</span></li>
-        </ol>
-        <p style="margin-top:12px">If John and Steve cannot lead it, a facilitator runs the same format with a three-minute recorded prompt from each.</p>
-      </div>
-    </div>
-
-    <div class="card sess">
-      <button class="sess-btn" type="button" aria-expanded="false" aria-controls="s3"><span><span class="label">Round 3 &middot; 45 min &middot; every pod</span><h3>Capstone Launch: what the project is, and starting the work</h3></span><span class="plus" aria-hidden="true">+</span></button>
-      <div class="sess-body" id="s3" hidden>
-        <p>Aboard coaches facilitate, so the session hands each pod straight into coaching.</p>
-        <ol class="steps">
-          <li><b>What it is</b> <span>(10 min). The seven-section capstone brief, a strong past example, the two-week timeline and the Week 4 presentations.</span></li>
-          <li><b>Choose the problem</b> <span>(15 min). Narrow to one problem worth solving that connects to a university priority, using a one-page screen.</span></li>
-          <li><b>Roles and first draft</b> <span>(10 min). Name a lead, a writer and a stakeholder liaison. Draft section 1 together.</span></li>
-          <li><b>Meet your coach</b> <span>(10 min). How coaching works across the next three weeks: pods set their own times with the coach, and agree their first meeting before they leave.</span></li>
-        </ol>
-      </div>
-    </div>
+    <article class="sheet" id="bo-home" aria-labelledby="bo-home-h">
+      <header class="sh-head">
+        <span class="sh-num" aria-hidden="true">1</span>
+        <div><span class="label">Breakout 1 of 3 &middot; Rounds 1 and 2 &middot; 45 min</span>
+        <h3 id="bo-home-h">Bring It Home: from insight to action with your team</h3>
+        <p class="sh-point">Turn one idea from today into something your team actually does in the next 30 days.</p></div>
+      </header>
+      <div class="facts"><div class="fact"><span class="label">Who leads</span><p>A facilitator from the program team or Aboard.</p></div><div class="fact"><span class="label">Who is in the room</span><p>About 34 people, seated with their pods.</p></div><div class="fact"><span class="label">You are handed</span><p>A Monday plan card and a pen.</p></div></div>
+      <div class="out"><span class="label">You walk out with</span><p>A filled-in Monday plan card: the idea in your team&rsquo;s words, one conversation to have, one team experiment, the sign it is working, a check-back date, and the date of your team huddle.</p></div>
+      <h4 class="run-h">What you do, minute by minute</h4>
+      <ol class="run"><li><span class="rt">0 to 5</span><div class="rw"><b>Pick one idea</b><span class="fmt">On your own</span><p>Write down the one idea from the module or this morning&rsquo;s talks that matters most to your team right now.</p></div></li><li><span class="rt">5 to 15</span><div class="rw"><b>Say it in 60 seconds</b><span class="fmt">On your own, then in pairs</span><p>Rewrite the idea in your team&rsquo;s language: what it is, why it matters here, what it asks of us. Read it to the person beside you. They tell you where they got lost.</p></div></li><li><span class="rt">15 to 30</span><div class="rw"><b>Rehearse the huddle</b><span class="fmt">Trios</span><p>Each person runs a three-minute team huddle on their idea. The other two play staff, one supportive and one skeptical. Two minutes of feedback, then rotate until all three have gone.</p></div></li><li><span class="rt">30 to 40</span><div class="rw"><b>Write the Monday plan</b><span class="fmt">On your own</span><p>Finish the card: the conversation you will have and with whom, the small experiment your team will run, the sign it is working, and the date you will check back.</p></div></li><li><span class="rt">40 to 45</span><div class="rw"><b>Commit out loud</b><span class="fmt">Pairs</span><p>Tell someone from another pod the date of your team huddle. Photograph your card. It goes to your coach.</p></div></li></ol>
+    </article>
+    <article class="sheet" id="bo-lab" aria-labelledby="bo-lab-h">
+      <header class="sh-head">
+        <span class="sh-num" aria-hidden="true">2</span>
+        <div><span class="label">Breakout 2 of 3 &middot; Rounds 1 and 2 &middot; 45 min</span>
+        <h3 id="bo-lab-h">Applied Leadership Lab <span class="tbd">Leads to be confirmed</span></h3>
+        <p class="sh-point">Take Entrepreneurial Mindset and Communication, Storytelling &amp; Brand off the main stage and apply them to a real problem in your own area.</p></div>
+      </header>
+      <div class="facts"><div class="fact"><span class="label">Who leads</span><p>Proposed: John Lutz in one room and Steve Ertel in the other. If not, a facilitator with a recorded prompt from each.</p></div><div class="fact"><span class="label">Who is in the room</span><p>About 34 people at tables of six, one pod per table.</p></div><div class="fact"><span class="label">You are handed</span><p>A problem card and a one-page pilot sketch sheet.</p></div></div>
+      <div class="out"><span class="label">You walk out with</span><p>A one-page pilot sketch: a 30-day test you can run in your own area, at no cost and without needing permission, with its first step.</p></div>
+      <h4 class="run-h">What you do, minute by minute</h4>
+      <ol class="run"><li><span class="rt">0 to 10</span><div class="rw"><b>Ask the speaker</b><span class="fmt">Whole room</span><p>Questions on the morning talk. Tables agree their best question first, so every table is heard.</p></div></li><li><span class="rt">10 to 15</span><div class="rw"><b>Name a real problem</b><span class="fmt">Tables</span><p>Each person writes one live problem on the card, such as a process that stalls or a message that is not landing. The table picks one to bring forward.</p></div></li><li><span class="rt">15 to 35</span><div class="rw"><b>Live clinic</b><span class="fmt">Whole room, then tables</span><p>The lead coaches two or three table problems in front of the room. Then each table runs the same pattern on every member&rsquo;s problem while the lead walks the room.</p></div></li><li><span class="rt">35 to 45</span><div class="rw"><b>Sketch your pilot</b><span class="fmt">On your own, then pairs</span><p>Fill in the sheet: what you will try, who is involved, how you will know it worked, and your first step. Swap with a neighbor for one improvement.</p></div></li></ol>
+      <p class="note">You hear one of the two speakers, depending on your room. Both rooms run the same format.</p>
+    </article>
+    <article class="sheet" id="bo-cap" aria-labelledby="bo-cap-h">
+      <header class="sh-head">
+        <span class="sh-num" aria-hidden="true">3</span>
+        <div><span class="label">Breakout 3 of 3 &middot; Round 3 &middot; 45 min &middot; every pod</span>
+        <h3 id="bo-cap-h">Capstone Launch: what the project is, and starting the work</h3>
+        <p class="sh-point">Leave knowing exactly what the capstone is, with your pod&rsquo;s problem chosen, roles set and your first coach meeting agreed.</p></div>
+      </header>
+      <div class="facts"><div class="fact"><span class="label">Who leads</span><p>An Aboard coach in each room. That coach stays with these pods for Weeks 2 to 4.</p></div><div class="fact"><span class="label">Who is in the room</span><p>About six pods per room, each pod at its own table.</p></div><div class="fact"><span class="label">You are handed</span><p>The seven-section capstone brief and a one-page problem screen.</p></div></div>
+      <div class="out"><span class="label">You walk out with</span><p>Your pod&rsquo;s chosen problem, a named lead, writer and stakeholder liaison, section 1 of the brief started, and a first coach meeting on the calendar.</p></div>
+      <h4 class="run-h">What you do, minute by minute</h4>
+      <ol class="run"><li><span class="rt">0 to 10</span><div class="rw"><b>Learn what the capstone is</b><span class="fmt">Whole room</span><p>The coach walks through the seven-section brief, a strong past example, and the timeline: build it in Weeks 3 and 4, present at the end of Week 4.</p></div></li><li><span class="rt">10 to 25</span><div class="rw"><b>Choose your problem</b><span class="fmt">Pods</span><p>List the problems each of you sees. Run the top three through the problem screen: does it connect to a university priority, can a pod move it in two weeks, and who owns it? Pick one.</p></div></li><li><span class="rt">25 to 35</span><div class="rw"><b>Set roles and start writing</b><span class="fmt">Pods</span><p>Name a lead, a writer and a stakeholder liaison. Draft section 1 of the brief together.</p></div></li><li><span class="rt">35 to 45</span><div class="rw"><b>Meet your coach</b><span class="fmt">Pods with coach</span><p>The coach explains how to reach them and how coaching works over the next three weeks. Agree your first meeting time before you leave.</p></div></li></ol>
+    </article>
     <p class="bridge">Next, who is in the <em>room</em>.</p>
   </div>
 </section>
