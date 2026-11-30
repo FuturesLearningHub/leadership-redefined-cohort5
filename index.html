@@ -155,6 +155,19 @@ h3{font-family:var(--sans);font-weight:600;font-size:1.15rem;line-height:1.35;ma
 .dec p{margin:0}
 .dec p span{display:block;color:var(--tx2);font-size:.95rem}
 
+.sub{font-family:var(--serif);font-weight:400;font-size:1.6rem;margin:48px 0 8px}
+.ev{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid var(--line)}
+.ev li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr) minmax(0,.9fr);gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.ev b{font-weight:600}
+.ev span{color:var(--tx2)}
+.ev a,.ev .src{font-size:.95rem;color:var(--link)}
+.ev .src{color:var(--tx2)}
+@media (max-width:760px){.ev li{grid-template-columns:1fr;gap:4px}}
+.kirk{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.kirk li{border-top:2px solid var(--acc);padding-top:12px}
+.kirk p{margin:0;color:var(--tx2)}
+@media (max-width:860px){.kirk{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.kirk{grid-template-columns:1fr}}
 /* footer */
 footer{background:#141414;color:#BDBDBD;padding:48px 0;border-top:1px solid rgba(207,174,112,.3);font-size:.95rem;--focus:#ECB748}
 footer .wrap{display:flex;gap:32px;align-items:flex-start;flex-wrap:wrap}
@@ -177,6 +190,7 @@ footer a{color:var(--vu-gold)}
     <nav aria-label="Sections">
       <ul class="links">
         <li><a href="#changes">What changes</a></li>
+        <li><a href="#why">Why</a></li>
         <li><a href="#arc">The arc</a></li>
         <li><a href="#day">The day</a></li>
         <li><a href="#breakouts">Breakouts</a></li>
@@ -214,19 +228,59 @@ footer a{color:var(--vu-gold)}
     <div class="grid g2">
       <article class="card change"><span class="label">Capstone and pods</span><p class="was">Never explained on the day.</p><p class="now">The course comes first, pods sit together from breakfast, and a 45-minute Capstone Launch ends with every pod booking its first coaching session.</p></article>
       <article class="card change"><span class="label">Too much sitting</span><p class="was">A long run of talks in one room.</p><p class="now">Shorter main-stage slots and three 45-minute breakouts that move people between rooms.</p></article>
-      <article class="card change"><span class="label">Overlapping talks</span><p class="was">Brand content repeated the Chancellor&rsquo;s vision.</p><p class="now">Each speaker gets a lane: the Chancellor on vision, Steve on carrying the story to your team, John on what to try at your level.</p></article>
+      <article class="card change"><span class="label">Overlapping talks</span><p class="was">Brand content repeated the Chancellor&rsquo;s vision.</p><p class="now">Each speaker keeps a distinct lane: the Chancellor on Vision, Strategy &amp; the Future of Vanderbilt, Steve on Communication, Storytelling &amp; Brand, and John on Entrepreneurial Mindset.</p></article>
       <article class="card change"><span class="label">Actionable for managers</span><p class="was">Hard to act on at a mid-manager level.</p><p class="now">A new session, Bring It Home, on engaging your staff, plus an applied lab proposed for John and Steve to lead.</p></article>
       <article class="card change"><span class="label">Energy and pacing</span><p class="was">Comedy opener got mixed reviews.</p><p class="now">Third Coast stays as the opener at 30 minutes, and Arthur Brooks resets the room at midday.</p></article>
       <article class="card change"><span class="label">Lunch and logistics</span><p class="was">Crowded seating, poor food, parking and audio trouble.</p><p class="now">A 45-minute elevated lunch at round tables in its own room, dietary needs taken at registration, assigned parking and an audio check in every room.</p></article>
     </div>
+    <p class="bridge">Next, the thinking behind the <em>design</em>.</p>
+  </div>
+</section>
+
+<section class="th-dark" id="why" aria-labelledby="why-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Why / 02</p>
+      <h2 id="why-h">Why it is built this <em>way</em>.</h2>
+      <p class="lead">These are experienced leaders. Adults learn best when they know why, bring their own experience, and use it right away, so every part of the program is built around their real work.</p>
+    </div>
+    <h3 class="sub">What adult learners need, and where the program gives it</h3>
+    <p class="note" style="margin:0 0 16px">Malcolm Knowles&rsquo; six principles of adult learning (andragogy).</p>
+    <div class="grid g3">
+      <article class="card"><span class="label">Need to know why</span><p>The whole program is shown at enrollment and on the day&rsquo;s first slide. The capstone is explained in its own session.</p></article>
+      <article class="card"><span class="label">Self-direction</span><p>Pods choose their own capstone problem and set their own 30-day team experiment.</p></article>
+      <article class="card"><span class="label">Their experience</span><p>The huddle rehearsal and the Lab clinic run on problems participants bring from their own units.</p></article>
+      <article class="card"><span class="label">Ready for their role</span><p>The cohort is M4 to E1, so every activity is aimed at leading a team and carrying university priorities to it.</p></article>
+      <article class="card"><span class="label">Problem centred</span><p>The capstone is a real problem tied to a university priority, worked across eight weeks.</p></article>
+      <article class="card"><span class="label">Internal motivation</span><p>Leaders commit out loud, coaches follow up, and the projects that move forward are celebrated at the showcase.</p></article>
+    </div>
+
+    <h3 class="sub">The evidence behind each design choice</h3>
+    <ul class="ev">
+      <li><b>The course comes before the day.</b><span>Knowledge is delivered online first, so the Symposium is spent applying it. Spreading study over weeks also improves retention compared with one long session.</span><a href="https://doi.org/10.1037/0033-2909.132.3.354">Cepeda et al., 2006</a></li>
+      <li><b>Shorter talks and three active breakouts.</b><span>A meta-analysis of 225 studies found active learning raised exam scores and cut failure rates compared with lecture. The studies were in university science courses, but the principle carries.</span><a href="https://doi.org/10.1073/pnas.1319030111">Freeman et al., 2014</a></li>
+      <li><b>A whole cycle in one day.</b><span>Hear an idea, reflect on it, shape it for your team, then try it in a rehearsal: Kolb&rsquo;s experiential learning cycle, with the capstone repeating it over eight weeks.</span><span class="src">Kolb, 1984, Experiential Learning</span></li>
+      <li><b>The Monday plan names a when and a what.</b><span>Plans written as &ldquo;when this happens, I will do that&rdquo; are carried out far more often than general goals.</span><a href="https://doi.org/10.1037/0003-066X.54.7.493">Gollwitzer, 1999</a></li>
+      <li><b>Pods, supervisors and coaching after the day.</b><span>Whether training is used on the job depends heavily on support in the work setting afterward, including from supervisors.</span><a href="https://doi.org/10.1111/j.1744-6570.1988.tb00632.x">Baldwin and Ford, 1988</a></li>
+      <li><b>Eight weeks with Aboard.</b><span>In a study of managers in a public agency, training followed by one-to-one coaching raised productivity far more than training alone (about 88 percent against 22 percent). It was a single small study, so treat the size of the gain with caution.</span><a href="https://doi.org/10.1177/009102609702600403">Olivero, Bane and Kopelman, 1997</a></li>
+    </ul>
+
+    <h3 class="sub">How we will know it worked</h3>
+    <p class="note" style="margin:0 0 16px">Four levels of evaluation (Kirkpatrick and Kirkpatrick, 2016).</p>
+    <ol class="kirk">
+      <li><span class="label">1 &middot; Reaction</span><p>A pulse survey at the end of the day, compared with the 2026 results.</p></li>
+      <li><span class="label">2 &middot; Learning</span><p>Course completion and its knowledge checks before the day.</p></li>
+      <li><span class="label">3 &middot; Behavior</span><p>The Monday plan check-in and coaching milestones at weeks 3, 5 and 7.</p></li>
+      <li><span class="label">4 &middot; Results</span><p>Capstone briefs, the showcase, and the projects units adopt.</p></li>
+    </ol>
     <p class="bridge">Next, the whole program from booking to <em>showcase</em>.</p>
   </div>
 </section>
 
-<section class="th-dark" id="arc" aria-labelledby="arc-h">
+<section class="th-light" id="arc" aria-labelledby="arc-h">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>The arc / 02</p>
+      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>The arc / 03</p>
       <h2 id="arc-h">Course first, then the <em>day</em>.</h2>
       <p class="lead">Weeks count from the Symposium, marked S. Participants spend about 15 weeks in the program: four on the course, one day together, eight weeks of coaching, then two more to the showcase.</p>
     </div>
@@ -246,10 +300,10 @@ footer a{color:var(--vu-gold)}
   </div>
 </section>
 
-<section class="th-light" id="day" aria-labelledby="day-h">
+<section class="th-dark" id="day" aria-labelledby="day-h">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>The day / 03</p>
+      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>The day / 04</p>
       <h2 id="day-h">The Symposium, minute by <em>minute</em>.</h2>
       <p class="lead">The program runs 8:00 a.m. to 4:45 p.m.: about four hours on the main stage, two hours fifteen in breakouts, a 45-minute lunch, and about an hour of transitions. Times hold until the date and venue are confirmed.</p>
     </div>
@@ -262,34 +316,34 @@ footer a{color:var(--vu-gold)}
     <p class="count" id="rosCount" role="status">Showing all 20 blocks.</p>
     <ol class="ros" id="ros">
       <li data-k="pause"><span class="t">7:15 to 8:00</span><span class="m">45 min</span><div class="what"><span class="kind">Arrival</span><b>Check-in and breakfast</b><span>Pods sit at their assigned round tables. Badges show pod number and breakout room.</span></div></li>
-      <li data-k="stage" class="stage"><span class="t">8:00 to 8:30</span><span class="m">30 min</span><div class="what"><span class="kind">Main stage</span><b>Third Coast Comedy: Yes, And Leadership</b><span>A shorter opener. They land one improv rule the breakouts reuse.</span></div></li>
+      <li data-k="stage" class="stage"><span class="t">8:00 to 8:30</span><span class="m">30 min</span><div class="what"><span class="kind">Main stage</span><b>Third Coast Comedy</b><span>A shorter opener than last time. The breakouts build on their improv.</span></div></li>
       <li data-k="stage" class="stage"><span class="t">8:30 to 8:35</span><span class="m">5 min</span><div class="what"><span class="kind">Main stage</span><b>Welcome and the arc of the day</b><span>Program lead shows the whole program on one slide.</span></div></li>
-      <li data-k="stage" class="stage"><span class="t">8:35 to 9:35</span><span class="m">60 min</span><div class="what"><span class="kind">Main stage</span><b>Chancellor Daniel Diermeier</b><span>Vision, strategy and what comes next, with about 15 minutes of moderated questions. Builds on the course rather than repeating it.</span></div></li>
+      <li data-k="stage" class="stage"><span class="t">8:35 to 9:35</span><span class="m">60 min</span><div class="what"><span class="kind">Main stage</span><b>Chancellor Daniel Diermeier: Vision, Strategy &amp; the Future of Vanderbilt</b><span>Includes about 15 minutes of moderated questions. Participants arrive having done his course modules on Reputational Stewardship and Mission and Margin.</span></div></li>
       <li data-k="pause"><span class="t">9:35 to 9:45</span><span class="m">10 min</span><div class="what"><span class="kind">Transition</span><b>Stretch and coffee</b></div></li>
-      <li data-k="stage" class="stage"><span class="t">9:45 to 10:15</span><span class="m">30 min</span><div class="what"><span class="kind">Main stage</span><b>Steven K. Ertel: carrying the story to your team</b><span>Brand and reputation, focused on what a manager says and does.</span></div></li>
-      <li data-k="stage" class="stage"><span class="t">10:15 to 10:45</span><span class="m">30 min</span><div class="what"><span class="kind">Main stage</span><b>John M. Lutz: the entrepreneurial move at your level</b><span>Change and pilot thinking, with one example a manager can run.</span></div></li>
+      <li data-k="stage" class="stage"><span class="t">9:45 to 10:15</span><span class="m">30 min</span><div class="what"><span class="kind">Main stage</span><b>Steven K. Ertel: Communication, Storytelling &amp; Brand</b><span>30 minutes. Brief him on what the course already covered so the talk goes further.</span></div></li>
+      <li data-k="stage" class="stage"><span class="t">10:15 to 10:45</span><span class="m">30 min</span><div class="what"><span class="kind">Main stage</span><b>John M. Lutz: Entrepreneurial Mindset</b><span>30 minutes. Brief him on what the course already covered so the talk goes further.</span></div></li>
       <li data-k="pause"><span class="t">10:45 to 11:00</span><span class="m">15 min</span><div class="what"><span class="kind">Transition</span><b>Break, then move to breakouts</b><span>Room signs and a host at each door.</span></div></li>
       <li data-k="breakout"><span class="t">11:00 to 11:45</span><span class="m">45 min</span><div class="what"><span class="kind">Breakout</span><b>Round 1</b><span>Group 1 in Bring It Home. Group 2 in the Applied Leadership Lab.</span></div></li>
       <li data-k="pause"><span class="t">11:45 to 12:00</span><span class="m">15 min</span><div class="what"><span class="kind">Transition</span><b>Walk to lunch</b></div></li>
       <li data-k="pause"><span class="t">12:00 to 12:45</span><span class="m">45 min</span><div class="what"><span class="kind">Lunch</span><b>Elevated lunch</b><span>Its own dining room, round tables, plated or chef stations, real dietary options.</span></div></li>
       <li data-k="pause"><span class="t">12:45 to 12:55</span><span class="m">10 min</span><div class="what"><span class="kind">Transition</span><b>Back to the main room</b></div></li>
-      <li data-k="stage" class="stage"><span class="t">12:55 to 1:55</span><span class="m">60 min</span><div class="what"><span class="kind">Main stage</span><b>Arthur Brooks: midday keynote</b><span>Length and topic to confirm with his team.</span></div></li>
+      <li data-k="stage" class="stage"><span class="t">12:55 to 1:55</span><span class="m">60 min</span><div class="what"><span class="kind">Main stage</span><b>Arthur Brooks</b><span>Session title, length and topic to confirm with his team.</span></div></li>
       <li data-k="pause"><span class="t">1:55 to 2:10</span><span class="m">15 min</span><div class="what"><span class="kind">Transition</span><b>Break, then move to breakouts</b></div></li>
       <li data-k="breakout"><span class="t">2:10 to 2:55</span><span class="m">45 min</span><div class="what"><span class="kind">Breakout</span><b>Round 2</b><span>Groups switch: Group 1 to the Lab, Group 2 to Bring It Home.</span></div></li>
       <li data-k="pause"><span class="t">2:55 to 3:05</span><span class="m">10 min</span><div class="what"><span class="kind">Transition</span><b>Pods stay together</b></div></li>
       <li data-k="breakout"><span class="t">3:05 to 3:50</span><span class="m">45 min</span><div class="what"><span class="kind">Breakout</span><b>Round 3: Capstone Launch</b><span>Every pod, with Aboard coaches facilitating.</span></div></li>
       <li data-k="pause"><span class="t">3:50 to 4:00</span><span class="m">10 min</span><div class="what"><span class="kind">Transition</span><b>Back to the main room</b></div></li>
-      <li data-k="stage" class="stage"><span class="t">4:00 to 4:45</span><span class="m">45 min</span><div class="what"><span class="kind">Main stage</span><b>Candice Storey Lee: high-performing teams</b><span>The last cohort&rsquo;s favorite closes the day. Her final five minutes bridge to coaching.</span></div></li>
+      <li data-k="stage" class="stage"><span class="t">4:00 to 4:45</span><span class="m">45 min</span><div class="what"><span class="kind">Main stage</span><b>Candice Storey Lee: High-Performing Teams</b><span>The last cohort&rsquo;s favorite closes the day. Her final five minutes bridge to coaching.</span></div></li>
       <li data-k="pause"><span class="t">4:45</span><span class="m">&nbsp;</span><div class="what"><span class="kind">Close</span><b>Day ends</b><span>To end at 4:00 instead, shorten Brooks to 45 minutes, the Chancellor&rsquo;s questions to 5, and each transition to 5.</span></div></li>
     </ol>
     <p class="bridge">Next, what happens inside the <em>breakouts</em>.</p>
   </div>
 </section>
 
-<section class="th-dark" id="breakouts" aria-labelledby="bo-h">
+<section class="th-light" id="breakouts" aria-labelledby="bo-h">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Breakouts / 04</p>
+      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Breakouts / 05</p>
       <h2 id="bo-h">Three rounds, every pod <em>moves</em>.</h2>
       <p class="lead">Two groups of about 68 fill four rooms of about 34. The groups swap between the two content sessions, then every pod goes to Capstone Launch.</p>
     </div>
@@ -349,10 +403,10 @@ footer a{color:var(--vu-gold)}
   </div>
 </section>
 
-<section class="th-light" id="cohort" aria-labelledby="co-h">
+<section class="th-dark" id="cohort" aria-labelledby="co-h">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Cohort / 05</p>
+      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Cohort / 06</p>
       <h2 id="co-h">137 leaders, 23 <em>pods</em>.</h2>
       <p class="lead">Staff leaders from grade M4 through E1, in 22 pods of six and one of five.</p>
     </div>
@@ -368,10 +422,10 @@ footer a{color:var(--vu-gold)}
   </div>
 </section>
 
-<section class="th-dark" id="plan" aria-labelledby="plan-h">
+<section class="th-light" id="plan" aria-labelledby="plan-h">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Plan / 06</p>
+      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Plan / 07</p>
       <h2 id="plan-h">Five workstreams, one <em>date</em>.</h2>
       <p class="lead">Weeks count back from the Symposium. Booking Arthur Brooks and reworking the course as pre-work sit on the critical path.</p>
     </div>
@@ -410,10 +464,10 @@ footer a{color:var(--vu-gold)}
   </div>
 </section>
 
-<section class="th-light" id="decisions" aria-labelledby="dec-h">
+<section class="th-dark" id="decisions" aria-labelledby="dec-h">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Decisions / 07</p>
+      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Decisions / 08</p>
       <h2 id="dec-h">What we still need to <em>confirm</em>.</h2>
       <p class="lead">These are working assumptions. The plan holds its shape if any of them change.</p>
     </div>
@@ -437,7 +491,7 @@ footer a{color:var(--vu-gold)}
     <img src="assets/img/vu-centered-white.png" alt="Vanderbilt University" width="110" height="110">
     <div>
       <p class="fprogram">Leadership Redefined &middot; Cohort 5</p>
-      <p>&copy; 2026 Vanderbilt University. Program plan, working draft.</p>
+      <p>&copy; 2026 Vanderbilt University. Program plan, working draft. Session titles are from the 2026 Leadership Redefined Symposium. Titles for Third Coast Comedy and Arthur Brooks are to be confirmed.</p>
       <p>Accessibility: this page is built to meet WCAG 2.2 Level AA. It works with a keyboard, a screen reader, 200% zoom and reduced motion. If anything here is hard to use, tell the Leadership Redefined program team and we will fix it.</p>
     </div>
   </div>
