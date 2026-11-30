@@ -168,6 +168,14 @@ h3{font-family:var(--sans);font-weight:600;font-size:1.15rem;line-height:1.35;ma
 .kirk p{margin:0;color:var(--tx2)}
 @media (max-width:860px){.kirk{grid-template-columns:1fr 1fr}}
 @media (max-width:480px){.kirk{grid-template-columns:1fr}}
+.evbox{margin-top:48px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ev-btn{all:unset;box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;cursor:pointer;padding:18px 0}
+.ev-btn:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.ev-btn .sub{display:block;margin:0 0 4px}
+.ev-hint{display:block;color:var(--tx2);font-size:.95rem}
+.ev-btn .plus{font-family:var(--sans);font-weight:400;font-size:2rem;line-height:1;color:var(--eyebrow);flex:none}
+.evbox .ev{margin-top:0}
+.evh{margin:0;font:inherit}
 /* footer */
 footer{background:#141414;color:#BDBDBD;padding:48px 0;border-top:1px solid rgba(207,174,112,.3);font-size:.95rem;--focus:#ECB748}
 footer .wrap{display:flex;gap:32px;align-items:flex-start;flex-wrap:wrap}
@@ -255,8 +263,9 @@ footer a{color:var(--vu-gold)}
       <article class="card"><span class="label">Internal motivation</span><p>Leaders commit out loud, coaches follow up, and pods present their work to leadership in Week 4.</p></article>
     </div>
 
-    <h3 class="sub">The evidence behind each design choice</h3>
-    <ul class="ev">
+    <div class="evbox">
+      <h3 class="evh"><button class="ev-btn" type="button" aria-expanded="false" aria-controls="evList"><span><span class="sub">The evidence behind each design choice</span><span class="ev-hint">Six studies, one per design choice. Show the evidence.</span></span><span class="plus" aria-hidden="true">+</span></button></h3>
+    <ul class="ev" id="evList" hidden>
       <li><b>A prep week before the day.</b><span>The module comes in the prep week, so the Symposium is spent applying it. Meeting the ideas three times, in the module, on the day and in the capstone, spaces the learning, which improves retention over one long session.</span><a href="https://doi.org/10.1037/0033-2909.132.3.354">Cepeda et al., 2006</a></li>
       <li><b>Shorter talks and three active breakouts.</b><span>A meta-analysis of 225 studies found active learning raised exam scores and cut failure rates compared with lecture. The studies were in university science courses, but the principle carries.</span><a href="https://doi.org/10.1073/pnas.1319030111">Freeman et al., 2014</a></li>
       <li><b>A whole cycle in one day.</b><span>Hear an idea, reflect on it, shape it for your team, then try it in a rehearsal: Kolb&rsquo;s experiential learning cycle, with the two capstone weeks repeating it.</span><span class="src">Kolb, 1984, Experiential Learning</span></li>
@@ -264,6 +273,7 @@ footer a{color:var(--vu-gold)}
       <li><b>Pods, supervisors and coaching after the day.</b><span>Whether training is used on the job depends heavily on support in the work setting afterward, including from supervisors.</span><a href="https://doi.org/10.1111/j.1744-6570.1988.tb00632.x">Baldwin and Ford, 1988</a></li>
       <li><b>Coaching with Aboard during the capstone.</b><span>In a study of managers in a public agency, training followed by one-to-one coaching raised productivity far more than training alone (about 88 percent against 22 percent). It was a single small study, so treat the size of the gain with caution.</span><a href="https://doi.org/10.1177/009102609702600403">Olivero, Bane and Kopelman, 1997</a></li>
     </ul>
+    </div>
 
     <h3 class="sub">How we will know it worked</h3>
     <p class="note" style="margin:0 0 16px">Four levels of evaluation (Kirkpatrick and Kirkpatrick, 2016).</p>
@@ -524,6 +534,15 @@ footer a{color:var(--vu-gold)}
       document.getElementById(b.getAttribute('aria-controls')).hidden = open;
       b.querySelector('.plus').textContent = open ? '+' : '−';
     });
+  });
+
+  var evb = document.querySelector('.ev-btn');
+  if (evb) evb.addEventListener('click', function(){
+    var open = evb.getAttribute('aria-expanded') === 'true';
+    evb.setAttribute('aria-expanded', open ? 'false' : 'true');
+    document.getElementById('evList').hidden = open;
+    evb.querySelector('.plus').textContent = open ? '+' : '\u2212';
+    evb.querySelector('.ev-hint').textContent = open ? 'Six studies, one per design choice. Show the evidence.' : 'Six studies, one per design choice. Hide the evidence.';
   });
 
   var links = document.querySelectorAll('.links a');
